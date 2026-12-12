@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these skills, please cite them as below."
+title: "Creative & UGC Engineering Skills"
+abstract: "Open-source agent skills for UGC strategy, hook research, creator outreach, creative testing, AI avatar video and reel QA."
+authors:
+  - family-names: Sharma
+    given-names: Chetna
+    alias: pengirlchetna
+repository-code: "https://github.com/pengirlchetna/creative-ugc-engineering-skills"
+license: MIT
+version: 0.1.0
+keywords: [UGC strategy, creative strategy, creative testing, creator outreach, AI avatar, agent skills]
