@@ -41,6 +41,7 @@ Plain Python, nothing to install.
 |---|---|
 | `scripts/test_budget.py` | Spend per test cell and days needed: `--cpa 40 --conversions 20 --cells 6 --daily 300` |
 | `scripts/glitch_timeline.py` | Merges logged avatar glitches into cover slots with frame handles |
+| `scripts/claim_check.py` | Opens every linked source in a draft and checks the quote and numbers are really there |
 
 ## What these skills won't do
 

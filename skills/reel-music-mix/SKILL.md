@@ -3,7 +3,7 @@ name: reel-music-mix
 description: Picks background music for a reel or video ad by energy, beat and licence, and mixes it under the voice so no word gets buried: tempo match to cut pace, ducking, intro and outro moves, loudness targets and a licence check. Use for "which song for this reel", "background music", "trending audio", "is the music too loud", music bed, or a music library for a creator account.
 when_to_use: background music, music for reel, trending audio, music bed, music too loud, sound mix, licensed music, original audio
 argument-hint: "[video or script] [platform] [mood]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Reel music mix
@@ -39,3 +39,21 @@ Lyrics fight a talking head. Instrumental by default.
 
 The track pick with two alternates and why, the licence line, and mix settings an editor can
 paste.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Which music for this 22-second demo reel, and is it too loud?"
+
+```markdown
+Pick: an upbeat lo-fi track at ~100 BPM (cut pace 1 beat per 2 cuts). Licence: in the platform's
+library for business accounts, cleared.
+Mix: bed -24 LUFS under voice, ducked -6 dB on speech, voice master untouched. Current bed is
+-17 LUFS and buries "two minutes" at 00:08.
+```
+
+## What it won't do
+
+- Licence rules differ for business and creator accounts; it checks, but the account owner confirms.
+- Taste is the person's call. It picks by job: energy, tempo, no lyrics under speech.

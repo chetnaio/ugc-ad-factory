@@ -3,7 +3,7 @@ name: ad-teardown-to-brief
 description: Breaks a reference ad (Meta Ad Library, TikTok, Reels, YouTube or a file) into its working parts (opening frame, tension, beat timing, proof, CTA, text layout, pacing) and rebuilds it as an original brief for your product, so you learn the mechanism without cloning the creative. Use when someone shares an ad and says "make one like this", "tear this down", "why does this ad work" or "remake this for us".
 when_to_use: ad teardown, make one like this, remake this ad, competitor ad, reference ad, why does this ad work, ad library, swipe file
 argument-hint: "[ad link or file] [our product]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Ad teardown to brief
@@ -47,3 +47,21 @@ layout that would make a viewer think it's the original brand.
 
 `./campaigns/teardowns/<brand>-<date>.md`: teardown sheet, mechanism line, the original brief
 and a short "what we kept / what we changed" table.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Tear down this ad and make one like it for us."
+
+```markdown
+Opening frame: hand slams laptop shut (0.0-0.8 s) · Tension: "3 a.m., deck due at 9" (0.8-2.5 s) ·
+Proof: real screen, 12 slides appear (6-11 s) · CTA: spoken + on-screen, 13 s
+Mechanism: a deadline panic resolved on screen in under 10 seconds.
+Our brief: same mechanism, our own scene (founder on a train before a pitch), our real product recording.
+```
+
+## What it won't do
+
+- Learns the mechanism, never the creative: no copied scripts, shots, music or likeness.
+- Can't see the reference ad's results; long run time is only a hint.

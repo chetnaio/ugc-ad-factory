@@ -3,7 +3,7 @@ name: creator-fit-outreach
 description: Builds a creator-fit scorecard, researches one real creator at a time, and drafts a personal pitch with a clear reply path, so outreach reads like a person who watched their videos. Use for creator outreach, influencer outreach, finding the right creators, personalised pitches, creator shortlists or a creator campaign process.
 when_to_use: creator outreach, influencer outreach, ugc creators, find creators, creator shortlist, pitch a creator, creator dm, creator email, creator campaign
 argument-hint: "[product] [audience] [platform] [creator handles, if any]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Creator fit outreach
@@ -47,3 +47,21 @@ A yes gets a brief from `ugc-strategy-brief` within 24 hours.
 
 `./campaigns/creators/<date>-shortlist.csv` (handle, gates, signal scores, 3 videos, idea,
 status) and one pitch draft per creator. A person sends them.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Shortlist and pitch 5 creators for our AI video tool."
+
+```markdown
+Scorecard: audience match 3/3 · makes tool demos 2/3 · comment quality 3/3 · posting rhythm 2/2 · brand safety pass
+Pitch to @sample.creator: "Your reel on cutting a 40-min podcast into shorts (8 Nov) is the exact job our tool does.
+Would you try it on your next one? If it saves you an hour, we'd pay for a post. If not, no post."
+Reply path: yes → brief + rate ask · maybe → 1 follow-up in 5 days · no reply → stop.
+```
+
+## What it won't do
+
+- One creator at a time, researched properly; it doesn't mass-mail.
+- Rates and contracts are the person's call; paid posts are always disclosed.

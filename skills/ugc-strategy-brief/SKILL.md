@@ -3,7 +3,7 @@ name: ugc-strategy-brief
 description: Turns an audience problem, a real product result and whatever performance data exists into a UGC creative strategy a creator can actually shoot: one audience truth, a product-content fit, three distinct concept cards and the test each one runs. Use for UGC strategy, creative strategy, creator briefs, "what should our creators make", angles for paid social, or turning research into a brief.
 when_to_use: ugc strategy, creative strategy, creator brief, ugc brief, angles, concepts for creators, paid social creative, what should we shoot, ai ugc
 argument-hint: "[product] [audience] [platform] [results or research, if any]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # UGC strategy brief
@@ -65,3 +65,20 @@ list (assets, rights, landing page, tracking). Then hand the cards to `ugc-test-
 - Borrow a real creator's face, voice, story or endorsement because the format worked.
 - Present a synthetic presenter as a customer.
 - Call anything a winner from views alone.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "UGC strategy for our AI deck tool."
+
+```markdown
+Audience truth: founders don't hate decks, they hate the formatting at 2 a.m.
+Product-content fit: the product is visual and fast, so screen proof beats talking about it.
+Concept card 1: "2 a.m. formatting". Creator shows a real deadline, prompts the tool, the deck builds on screen. Test: hook rate vs control.
+```
+
+## What it won't do
+
+- The audience truth comes from real evidence (reviews, threads, interviews), not a guess.
+- AI or hired people demonstrate the product; they never pose as customers.

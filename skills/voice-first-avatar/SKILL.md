@@ -3,7 +3,7 @@ name: voice-first-avatar
 description: A voice-first pipeline for AI avatar and talking-head videos: lock the voice master first, build word timings, generate video in short chunks synced to the voice, then audit lip sync into a glitch timeline the edit covers with B-roll. Use for AI avatar videos, lip sync problems, "the mouth doesn't match", avatar ads, voice-first video, or finding the glitches to hide.
 when_to_use: ai avatar, avatar video, lip sync, lipsync glitches, talking avatar, voice first, avatar ad, motion control, glitch timeline
 argument-hint: "[voice file or script] [avatar or reference video]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Voice-first avatar
@@ -50,3 +50,23 @@ Cover whole shots, never just the mouth. Re-watch every join. Then hand the cut 
 
 Present an avatar as a real customer, or clone a real person's face or voice without their
 written consent. Follow each platform's AI-content disclosure.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "The avatar's mouth doesn't match. Find the glitches."
+
+```markdown
+Voice master locked (00:31, -16 LUFS). 12 chunks timed to it.
+Glitch timeline:
+| Time | Issue | Cover |
+| 00:04.2-00:05.0 | lips lag on "two minutes" | cut to screen proof |
+| 00:18.6-00:19.3 | teeth blur | B-roll of the deck |
+Re-audit after covers: 0 visible glitches.
+```
+
+## What it won't do
+
+- The voice master is never retimed to fit the picture; the picture fits the voice.
+- AI avatars demonstrate; they never pose as real customers, and platform AI labels are followed.

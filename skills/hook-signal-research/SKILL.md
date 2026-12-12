@@ -3,7 +3,7 @@ name: hook-signal-research
 description: Mines Reddit threads, high-response X posts and live Meta Ad Library creatives for a named audience and product, throws out the noise, and turns what's left into up to three evidence-linked concepts with opening lines a person reviews. Use for "research hooks", "find winning angles", "mine Reddit / X / the ad library", hook research, or a weekly hook report.
 when_to_use: hooks, hook research, angles, reddit research, ad library research, what's working in ads, viral hooks, opening lines, creative research
 argument-hint: "[audience] [product] [platform] [sources to search]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Hook signal research
@@ -51,3 +51,20 @@ rejected results with a reason each, failed sources and the decisions a person n
 ## Never
 
 Copy another creator's audio, footage, identity or story. Contact anyone, publish, or launch.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Research hooks for founders who hate making decks."
+
+```markdown
+Ledger: 38 signals pulled, 11 kept (27 off-audience or too old).
+Concept 1: "the 3 a.m. deck". Evidence: 6 Reddit threads (linked), 2 ads live 60+ days with the same tension.
+Opening line: "It's 3 a.m. and the deck is still 4 slides."
+```
+
+## What it won't do
+
+- Signals are evidence of attention, not proof of sales. Concepts still need a test.
+- Never copies another creator's words or format wholesale.

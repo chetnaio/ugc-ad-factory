@@ -3,7 +3,7 @@ name: ugc-test-plan
 description: Designs creative tests that teach something: distinct concepts first, then hooks inside a winner, one primary metric, a control, a budget per cell and a decision rule, plus a learning log that keeps "attention signal" separate from "business signal". Use for creative testing plans, hook tests, UGC test budgets, reading test results, or "is this ad a winner".
 when_to_use: creative test, hook test, ugc test plan, test budget, is this a winner, creative learning log, read my test results, ad testing
 argument-hint: "[concepts or ads] [budget] [primary metric] [baseline CPA or hook rate]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # UGC test plan
@@ -51,3 +51,21 @@ Verdicts: **attention signal**, **business signal**, **replicated signal**, **in
 
 `./campaigns/tests/<date>-plan.md` and a row per cell in `./campaigns/tests/learning-log.csv`
 (date, concept, variable changed, metric, result, verdict, next test).
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Test plan for 3 UGC concepts, ₹90k budget."
+
+```markdown
+Round 1: 3 concepts × 1 hook each, ₹30k each over 7 days. Metric that decides: cost per trial.
+Control: current best ad. Decision rule (written now): a concept wins at 20%+ lower cost per trial
+than control with 30+ trials; else no winner.
+Learning log: hook rate is the attention signal; cost per trial is the business signal.
+```
+
+## What it won't do
+
+- Small budgets can't read many cells; it cuts cells before it lowers the bar.
+- A winner on attention alone isn't called a winner.

@@ -3,7 +3,7 @@ name: reel-edit-qa
 description: The editing grammar and pre-delivery check for vertical talking-head reels and video ads: voice as the clock, a hook in the first 2 seconds, a new visual beat every 1-4 seconds, word-timed captions in safe zones, real product proof, glitch covers, synced SFX and loudness targets. Use when editing or reviewing a reel, briefing an editor, or asking "is this cut ready".
 when_to_use: edit a reel, review my edit, is this cut ready, captions, pacing, sfx, audio mix, talking head edit, video ad qa, brief an editor
 argument-hint: "[video file or edit plan] [platform]"
-version: 0.1.0
+version: 0.2.0
 ---
 
 # Reel edit QA
@@ -44,3 +44,22 @@ Load `../marketing-ground-rules/SKILL.md` first.
 
 `./campaigns/edits/<name>-qa.md`: pass/fail per line above with timestamps for every fail, and
 the 3 fixes that matter most.
+
+## Example
+
+_Illustrative: it shows the shape of the output, not a real result._
+
+**Ask:** "Is this cut ready?"
+
+```markdown
+FAIL, 3 fixes:
+- 00:00-00:02 hook text appears at 1.4 s; move to frame 1.
+- 00:11-00:15 no visual change for 4.2 s; add a punch-in or a proof cut.
+- Loudness -11 LUFS; target -14 for Reels.
+PASS: captions in safe zone, real product proof at 00:06, SFX on beat.
+```
+
+## What it won't do
+
+- Checks the craft; it can't promise the reel performs.
+- Needs the actual file (or a frame grab every second) to judge timing.
