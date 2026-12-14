@@ -5,8 +5,8 @@ abstract: "Open-source agent skills for UGC strategy, hook research, creator out
 authors:
   - family-names: Sharma
     given-names: Chetna
-    alias: pengirlchetna
-repository-code: "https://github.com/pengirlchetna/creative-ugc-engineering-skills"
+    alias: chetnaio
+repository-code: "https://github.com/chetnaio/creative-ugc-engineering-skills"
 license: MIT
 version: 0.1.0
 keywords: [UGC strategy, creative strategy, creative testing, creator outreach, AI avatar, agent skills]

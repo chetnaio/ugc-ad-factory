@@ -9,14 +9,14 @@ Written from running creative at [Runable](https://runable.com) and Bulba. Works
 ## Install
 
 ```bash
-npx skills add pengirlchetna/creative-ugc-engineering-skills
+npx skills add chetnaio/creative-ugc-engineering-skills
 ```
 
 | Where | How |
 |---|---|
-| **Runable** | Say *"install the skills from github.com/pengirlchetna/creative-ugc-engineering-skills"* in any chat |
-| **Claude Code** | `/plugin marketplace add pengirlchetna/creative-ugc-engineering-skills` then `/plugin install creative-ugc-engineering-skills` |
-| **Cursor · Codex · Gemini CLI** | `npx skills add pengirlchetna/creative-ugc-engineering-skills`, or copy a folder from `skills/` |
+| **Runable** | Say *"install the skills from github.com/chetnaio/creative-ugc-engineering-skills"* in any chat |
+| **Claude Code** | `/plugin marketplace add chetnaio/creative-ugc-engineering-skills` then `/plugin install creative-ugc-engineering-skills` |
+| **Cursor · Codex · Gemini CLI** | `npx skills add chetnaio/creative-ugc-engineering-skills`, or copy a folder from `skills/` |
 
 ## The skills
 
@@ -52,8 +52,8 @@ Plain Python, nothing to install.
 
 ## All packs
 
-[gtm-engineering-skills](https://github.com/pengirlchetna/gtm-engineering-skills) · [aeo-skills](https://github.com/pengirlchetna/aeo-skills) · [seo-skills](https://github.com/pengirlchetna/seo-skills) · [google-ads-skills](https://github.com/pengirlchetna/google-ads-skills) · [meta-ads-skills](https://github.com/pengirlchetna/meta-ads-skills) · [cro-skills](https://github.com/pengirlchetna/cro-skills) · [growth-skills](https://github.com/pengirlchetna/growth-skills)
+[gtm-engineering-skills](https://github.com/chetnaio/gtm-engineering-skills) · [aeo-skills](https://github.com/chetnaio/aeo-skills) · [seo-skills](https://github.com/chetnaio/seo-skills) · [google-ads-skills](https://github.com/chetnaio/google-ads-skills) · [meta-ads-skills](https://github.com/chetnaio/meta-ads-skills) · [cro-skills](https://github.com/chetnaio/cro-skills) · [growth-skills](https://github.com/chetnaio/growth-skills)
 
-Made by [Chetna Sharma](https://github.com/pengirlchetna). MIT licensed.
+Made by [Chetna Sharma](https://github.com/chetnaio). MIT licensed.
 
 <sub>UGC strategy · AI UGC · creative strategy · creative testing · hook research · creator outreach · influencer marketing · AI avatar video · lip sync · reel editing · Meta ads creative · TikTok ads · Claude skills · agent skills</sub>
