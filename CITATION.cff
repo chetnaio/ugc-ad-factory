@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use these skills, please cite them as below."
-title: "Creative & UGC Engineering Skills"
+title: "UGC Ad Factory"
 abstract: "Open-source agent skills for UGC strategy, hook research, creator outreach, creative testing, AI avatar video and reel QA."
 authors:
   - family-names: Sharma
     given-names: Chetna
     alias: chetnaio
-repository-code: "https://github.com/chetnaio/creative-ugc-engineering-skills"
+repository-code: "https://github.com/chetnaio/ugc-ad-factory"
 license: MIT
-version: 0.1.0
+version: "0.2.2"
 keywords: [UGC strategy, creative strategy, creative testing, creator outreach, AI avatar, agent skills]

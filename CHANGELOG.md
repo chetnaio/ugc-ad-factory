@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2 (2026-12-14)
+
+- Renamed from creative-ugc-engineering-skills to ugc-ad-factory. Old links and install commands redirect.
+
 ## 0.2.1 (2026-12-14)
 
 - GitHub account renamed to chetnaio: install commands and links point to github.com/chetnaio.

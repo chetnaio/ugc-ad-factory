@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/hero.svg" width="100%" alt="Creative and UGC engineering skills by Chetna Sharma: UGC strategy briefs, hook research, creator outreach, creative test plans, AI avatar video and reel QA"></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="UGC Ad Factory by Chetna Sharma: UGC strategy briefs, hook research, creator outreach, creative test plans, AI avatar video and reel QA"></p>
 
-# Creative & UGC Engineering Skills
+# UGC Ad Factory
 
 Open-source agent skills for **UGC strategy, creative testing, creator outreach and AI video**. Paid social runs on creative, so I treat creative like engineering: one audience truth, real product proof, a test that teaches something, and a QA pass before anything ships.
 
@@ -9,14 +9,14 @@ Written from running creative at [Runable](https://runable.com) and Bulba. Works
 ## Install
 
 ```bash
-npx skills add chetnaio/creative-ugc-engineering-skills
+npx skills add chetnaio/ugc-ad-factory
 ```
 
 | Where | How |
 |---|---|
-| **Runable** | Say *"install the skills from github.com/chetnaio/creative-ugc-engineering-skills"* in any chat |
-| **Claude Code** | `/plugin marketplace add chetnaio/creative-ugc-engineering-skills` then `/plugin install creative-ugc-engineering-skills` |
-| **Cursor · Codex · Gemini CLI** | `npx skills add chetnaio/creative-ugc-engineering-skills`, or copy a folder from `skills/` |
+| **Runable** | Say *"install the skills from github.com/chetnaio/ugc-ad-factory"* in any chat |
+| **Claude Code** | `/plugin marketplace add chetnaio/ugc-ad-factory` then `/plugin install ugc-ad-factory` |
+| **Cursor · Codex · Gemini CLI** | `npx skills add chetnaio/ugc-ad-factory`, or copy a folder from `skills/` |
 
 ## The skills
 
@@ -52,7 +52,7 @@ Plain Python, nothing to install.
 
 ## All packs
 
-[gtm-engineering-skills](https://github.com/chetnaio/gtm-engineering-skills) · [aeo-skills](https://github.com/chetnaio/aeo-skills) · [seo-skills](https://github.com/chetnaio/seo-skills) · [google-ads-skills](https://github.com/chetnaio/google-ads-skills) · [meta-ads-skills](https://github.com/chetnaio/meta-ads-skills) · [cro-skills](https://github.com/chetnaio/cro-skills) · [growth-skills](https://github.com/chetnaio/growth-skills)
+[pipeline-on-autopilot](https://github.com/chetnaio/pipeline-on-autopilot) · [get-cited-by-chatgpt](https://github.com/chetnaio/get-cited-by-chatgpt) · [outrank-anyone](https://github.com/chetnaio/outrank-anyone) · [google-ads-autopilot](https://github.com/chetnaio/google-ads-autopilot) · [meta-ads-autopilot](https://github.com/chetnaio/meta-ads-autopilot) · [fix-my-landing-page](https://github.com/chetnaio/fix-my-landing-page) · [one-person-marketing-team](https://github.com/chetnaio/one-person-marketing-team)
 
 Made by [Chetna Sharma](https://github.com/chetnaio). MIT licensed.
 

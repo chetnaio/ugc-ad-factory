@@ -1,11 +1,11 @@
 {
-  "name": "creative-ugc-engineering-skills",
-  "version": "0.2.1",
-  "description": "Creative & UGC Engineering Skills by Chetna Sharma: UGC strategy briefs, hook research, creator outreach, creative test plans, AI avatar video and reel QA.",
+  "name": "ugc-ad-factory",
+  "version": "0.2.2",
+  "description": "UGC Ad Factory by Chetna Sharma: UGC strategy briefs, hook research, creator outreach, creative test plans, AI avatar video and reel QA.",
   "author": {
     "name": "Chetna Sharma"
   },
-  "homepage": "https://github.com/chetnaio/creative-ugc-engineering-skills",
+  "homepage": "https://github.com/chetnaio/ugc-ad-factory",
   "keywords": [
     "marketing",
     "agent-skills",
