@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0 (2026-12-15)
+
+- New skills `thumbnail-packaging` (outlier study, 3 concepts, phone check, Test & Compare) and `still-to-reel` (one image to 9:16 motion), with `scripts/thumb_check.py` and `scripts/still_to_reel.py`.
+
 ## 0.2.2 (2026-12-14)
 
 - Renamed from creative-ugc-engineering-skills to ugc-ad-factory. Old links and install commands redirect.

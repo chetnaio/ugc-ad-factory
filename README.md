@@ -29,6 +29,8 @@ npx skills add chetnaio/ugc-ad-factory
 | [`ad-teardown-to-brief`](skills/ad-teardown-to-brief) | *"Tear down this competitor ad and rebuild it as our own brief."* |
 | [`reel-edit-qa`](skills/reel-edit-qa) | *"Is this cut ready? Check pacing, captions, audio and safe zones."* |
 | [`voice-first-avatar`](skills/voice-first-avatar) | *"The avatar's mouth drifts. Build a glitch timeline and tell me what to cover."* |
+| [`thumbnail-packaging`](skills/thumbnail-packaging) | *"Title and thumbnail for my video on building a site in 10 minutes. Study the outliers first."* |
+| [`still-to-reel`](skills/still-to-reel) | *"Our best static ad is a product photo. Turn it into 3 Reels with different moves."* |
 | [`reel-music-mix`](skills/reel-music-mix) | *"Pick licensed music for this 30-second explainer and give me mix settings."* |
 | [`marketing-ground-rules`](skills/marketing-ground-rules) | Loaded by every skill: the claim gate, data labels, nothing goes live without a person |
 | [`brand-context`](skills/brand-context) | Your brand, audience and proof in one file every skill reads |
@@ -41,6 +43,8 @@ Plain Python, nothing to install.
 |---|---|
 | `scripts/test_budget.py` | Spend per test cell and days needed: `--cpa 40 --conversions 20 --cells 6 --daily 300` |
 | `scripts/glitch_timeline.py` | Merges logged avatar glitches into cover slots with frame handles |
+| `scripts/thumb_check.py` | Your thumbnails next to the niche outliers at phone feed sizes, plus a greyscale contrast check |
+| `scripts/still_to_reel.py` | One image to a 1080×1920 reel: push-in, pan or two-layer parallax, text kept in the safe zone |
 | `scripts/claim_check.py` | Opens every linked source in a draft and checks the quote and numbers are really there |
 
 ## What these skills won't do
@@ -56,4 +60,4 @@ Plain Python, nothing to install.
 
 Made by [Chetna Sharma](https://github.com/chetnaio). MIT licensed.
 
-<sub>UGC strategy · AI UGC · creative strategy · creative testing · hook research · creator outreach · influencer marketing · AI avatar video · lip sync · reel editing · Meta ads creative · TikTok ads · Claude skills · agent skills</sub>
+<sub>UGC strategy · AI UGC · creative strategy · creative testing · hook research · creator outreach · influencer marketing · AI avatar video · YouTube thumbnails · image to video · lip sync · reel editing · Meta ads creative · TikTok ads · Claude skills · agent skills</sub>
