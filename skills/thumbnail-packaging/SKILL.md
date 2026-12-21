@@ -3,7 +3,7 @@ name: thumbnail-packaging
 description: Packages a video so people click: studies what the outliers in your niche put on their thumbnails and titles right now, turns that into 3 genuinely different title + thumbnail concepts, checks each at the size people actually see it on a phone, and sets up a proper test. Covers YouTube thumbnails, Shorts and Reels covers. Use for "make a thumbnail", "why is my CTR low", "title and thumbnail ideas", "packaging", "cover for this reel", or before any upload.
 when_to_use: thumbnail, youtube thumbnail, title ideas, packaging, low ctr, reel cover, shorts cover, test and compare, a/b test thumbnail, click-through rate
 argument-hint: "[video topic or file] [channel or niche] [current CTR, optional]"
-version: 0.1.0
+version: 0.1.1
 ---
 
 # Thumbnail packaging
@@ -53,6 +53,8 @@ Specs to hit (check the current help pages before you export):
 - YouTube thumbnail: 1280×720, 16:9, under 2 MB ([YouTube Help](https://support.google.com/youtube/answer/72431)).
 - Reels and Shorts cover: 1080×1920, with the title and subject inside the centre 3:4 area so
   the profile grid crop still works.
+- Shorts now take an uploaded custom thumbnail (9:16) in YouTube Studio: Content, Shorts tab,
+  Thumbnail, Upload file. The channel must be verified ([YouTube Help](https://support.google.com/youtube/answer/72431)).
 
 ## Phase 4: test it properly
 
