@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.2 (2026-12-22)
+
+- Ground rules: check Pennsylvania’s AI-ad disclosure rule before shipping synthetic creative.
+
 ## 0.3.1 (2026-12-21)
 
 - `thumbnail-packaging`: Shorts now take an uploaded 9:16 custom thumbnail in YouTube Studio.
